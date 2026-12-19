@@ -1,243 +1,634 @@
-/* General Reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-  
-  body {
-    font-family: 'Arial', sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background: #f9f9f9;
-    margin: 0;
-  }
-  
-  header {
-    position: sticky; 
-    top: 0; 
-    z-index: 1000; 
-    background: linear-gradient(135deg, #000000, #222222);
-    color: white;
-    padding: 1rem 0;
-    text-align: center;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+:root {
+  --bg: #000;
+  --card: #0a0a0a;
+  --line: #3a3a3a;
+  --text: #f2f2f2;
+  --dim: #b0b0b0;
+  --accent: #fff;
 }
 
-  
-  header h1 {
-    margin-bottom: 0.5rem;
-    font-size: 2.5rem;
-  }
-  
-  header nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 1.5rem;
-    margin: 10px 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+/* real star photo, credit is under the gallery */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #000 url("media/night-sky.jpg") center / cover;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #000;
+  border-bottom: 1px solid var(--line);
+  padding: 0.8rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.2rem 1.2rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
 }
 
 header nav a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    font-size: 1.1rem;
-    padding: 8px 12px;
-    border-radius: 5px;
-    transition: background-color 0.3s, color 0.3s;
+  color: var(--dim);
+  font-weight: 600;
 }
 
 header nav a:hover {
-    background-color: #ffe600;
-    color: #333;
-}
-
-
-  section {
-    padding: 2rem;
-    background: white;
-    margin: 1rem auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    max-width: 1000px;
-  }
-  
-  section h2 {
-    font-size: 2rem;
-    margin-bottom: 1rem;
-    color: #000000;
-  }
-  
-  section h3 {
-    margin-top: 1.5rem;
-    font-size: 1.5rem;
-    color: #222222;
-  }
-  
-  blockquote {
-    font-size: 1.2rem;
-    color: #555;
-    margin: 1rem 0;
-    border-left: 4px solid #000000;
-    padding-left: 1rem;
-  }
-  
-  ul {
-    list-style-type: disc;
-    padding-left: 1.5rem;
-  }
-  
-  ol {
-    list-style-type: decimal;
-    padding-left: 1.5rem;
-  }
-  
-  a {
-    color: #000000;
-    text-decoration: none;
-    font-weight: bold;
-  }
-  
-  a:hover {
-    text-decoration: underline;
-  }
-  
-  .image-container img {
-    max-width: 300px; /* Set a smaller max width */
-    height: auto;
-    margin: 10px;
-    border: 2px solid #ddd;
-    border-radius: 10px;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.image-container img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-
-  
-  .video-link {
-    display: inline-block;
-    padding: 12px 18px;
-    background: linear-gradient(90deg, #000000, #444444);
-    color: white;
-    font-size: 1rem;
-    font-weight: bold;
-    border-radius: 8px;
-    text-decoration: none;
-    margin-top: 15px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease-in-out;
-}
-
-.video-link:hover {
-    background: linear-gradient(90deg, #222222, #555555);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
-    transform: translateY(-2px);
-}
-
-  
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 1.5rem;
-  }
-  
-  table th,
-  table td {
-    text-align: left;
-    padding: 0.8rem;
-    border: 1px solid #ddd;
-  }
-  
-  table th {
-    background: #000000;
-    color: white;
-  }
-  
-  table tr:nth-child(even) {
-    background: #f9f9f9;
-  }
-  
-  table tr:hover {
-    background: #f1f1f1;
-  }
-  
-  .key-notes {
-    background: #f9f9f9;
-    padding: 1rem;
-    border-left: 4px solid #000000;
-    margin-top: 1rem;
-  }
-  
-  img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 5px;
-  }
-  
-  hr {
-    border: none;
-    height: 1px;
-    background: #ddd;
-    margin: 2rem 0;
-  }
-  
-  footer {
-    text-align: center;
-    padding: 1rem;
-    background: #000000;
-    color: white;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-  }
-  
-  section#prototype {
-    padding: 20px;
-    background: white;
-    margin: 20px auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    border: 1px solid #ddd;
-    max-width: 1000px;
-}
-
-.video-container {
-    position: relative;
-    padding-bottom: 56.25%; /* 16:9 aspect ratio */
-    height: 0;
-    overflow: hidden;
-    max-width: 100%;
-    margin: 20px auto;
-}
-
-.video-container iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
-html {
-    scroll-behavior: smooth;
+  color: var(--accent);
 }
 
 section {
-    padding: 4rem 2rem; 
-    background: white;
-    margin: 1rem auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    max-width: 1000px;
-    scroll-margin-top: 80px; 
+  max-width: 1000px;
+  margin: 2rem auto 4rem;
+  padding: 2.5rem 2rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  scroll-margin-top: 110px;
+}
+
+h2 {
+  font-size: 1.9rem;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--line);
+}
+
+h4 {
+  margin: 1rem 0 0.4rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--dim);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+nav a,
+.button {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+hr {
+  display: none;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
+.image-container img {
+  max-width: 300px;
+}
+
+/* pics and videos next to each other */
+.media-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 760px;
+  margin: 1.5rem auto;
+}
+
+.media-row.single {
+  grid-template-columns: 1fr;
+  max-width: 420px;
+}
+
+.media-row img,
+.media-row.wide {
+  grid-template-columns: 1fr;
+}
+
+.media-row video {
+  display: block;
+  width: 100%;
+}
+
+.button {
+  display: inline-block;
+  margin: 0.5rem 0 1rem;
+  padding: 0.7rem 1.3rem;
+  background: var(--accent);
+  color: #000;
+  font-weight: 700;
+  border-radius: 0;
+}
+
+.button:hover {
+  background: #cfcfcf;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+}
+
+th {
+  background: #1a1a1a;
+}
+
+.commands {
+  max-width: 480px;
+}
+
+.commands td:first-child {
+  width: 110px;
+  white-space: nowrap;
+}
+
+kbd,
+code {
+  font-family: Consolas, monospace;
+  background: #1a1a1a;
+  border-radius: 0;
+  padding: 0.1rem 0.45rem;
+}
+
+/* these let the browser animate an angle and the globe frames */
+@property --t { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+@property --fx { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --fy { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+
+/* each file is 300 frames of one moon turning, made from real nasa/usgs maps */
+#homepage, .planet[href="#homepage"], .side[href="#"] { --pic: url("media/planets/europa.webp"); }
+#budget-breakdown, .planet[href="#budget-breakdown"], .side[href="#budget-breakdown"] { --pic: url("media/planets/io.webp"); }
+#design-process, .planet[href="#design-process"], .side[href="#design-process"] { --pic: url("media/planets/ganymede.webp"); }
+#system-diagrams, .planet[href="#system-diagrams"], .side[href="#system-diagrams"] { --pic: url("media/planets/callisto.webp"); }
+#software, .planet[href="#software"], .side[href="#software"] { --pic: url("media/planets/titan.webp"); }
+#electrical, .planet[href="#electrical"], .side[href="#electrical"] { --pic: url("media/planets/mimas.webp"); }
+#mechanical, .planet[href="#mechanical"], .side[href="#mechanical"] { --pic: url("media/planets/iapetus.webp"); }
+#gallery, .side[href="#gallery"] { --pic: url("media/planets/sun.png"); }
+
+section h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.5em;
+  vertical-align: -0.06em;
+}
+
+/* a globe with a shadow on the side facing away from the sun */
+section h2::before,
+.planet::before,
+.side::before {
+  --lx: 30%;
+  --ly: 28%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at var(--lx) var(--ly), transparent 22%, rgba(0, 0, 0, 0.4) 55%, rgba(0, 0, 0, 0.88) 88%),
+    var(--pic) var(--fx) var(--fy) / 2000% 1500%;
+}
+
+.planet::before,
+.side::before {
+  animation: spin-x 4s steps(20, jump-none) infinite, spin-y 60s steps(15, jump-none) infinite;
+}
+
+/* the sun makes its own light */
+#gallery h2::before {
+  background: var(--pic) center / 118% no-repeat;
+  animation: none;
+}
+
+@keyframes spin-x {
+  from { --fx: 0%; }
+  to { --fx: 100%; }
+}
+
+@keyframes spin-y {
+  from { --fy: 0%; }
+  to { --fy: 100%; }
+}
+
+/* tau ceti system at the top, seen from an angle */
+.system {
+  /* keeps the planet layers in here so they go under the menu */
+  isolation: isolate;
+  --size: min(94vw, 1000px);
+  --squash: 0.4;
+  --lean: -12deg;
+  position: relative;
+  width: var(--size);
+  height: calc(var(--size) * 0.54);
+  margin: 2rem auto 3rem;
+}
+
+.orbits {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%) rotate(var(--lean));
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.45);
+  stroke-width: 1;
+}
+
+.star {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 104px;
+  height: 104px;
+  transform: translate(-50%, -50%);
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 0 4px #000, 0 0 10px #000;
+}
+
+/* the surface drifts sideways in two layers, so it turns and looks like it is boiling */
+.star::before,
+.side[href="#gallery"]::before {
+  --w: 310px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 45%, rgba(150, 30, 0, 0.35) 62%, rgba(90, 10, 0, 0.8) 71%),
+    url("media/planets/sun-map.jpg") 0 0 / var(--w) 100%,
+    url("media/planets/sun-map.jpg") 0 100% / calc(var(--w) * 1.5) 150%;
+  background-blend-mode: normal, lighten, normal;
+  animation: sun-turn 260s linear infinite;
+}
+
+.star::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: -1;
+}
+
+.star::after {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: -2;
+  border-radius: 50%;
+  background: #c8560f;
+  box-shadow: 0 0 34px 9px rgba(255, 150, 50, 0.75), 0 0 120px 40px rgba(255, 110, 20, 0.28);
+  animation: flicker 11s ease-in-out infinite;
+}
+
+.side[href="#gallery"]::before {
+  --w: 134px;
+}
+
+@keyframes sun-turn {
+  to { background-position: 0 0, var(--w) 0, calc(var(--w) * 3) 100%; }
+}
+
+/* uneven on purpose, but soft so it never flashes */
+@keyframes flicker {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  9% { opacity: 1; transform: scale(1.03); }
+  17% { opacity: 0.7; transform: scale(1); }
+  31% { opacity: 0.95; transform: scale(1.02); }
+  38% { opacity: 0.62; transform: scale(0.99); }
+  52% { opacity: 1; transform: scale(1.045); }
+  63% { opacity: 0.75; transform: scale(1.01); }
+  71% { opacity: 0.9; transform: scale(1.03); }
+  86% { opacity: 0.6; transform: scale(0.99); }
+}
+
+.star:hover {
+  text-decoration: none;
+}
+
+.star:hover::before,
+.planet:hover::before {
+  filter: brightness(1.25);
+}
+
+/* inner orbits go around faster than outer ones, like a real star system */
+.planet {
+  --t: calc(var(--p) * 360deg);
+  --d: calc(var(--size) * var(--r));
+  --x: calc(cos(var(--t)) * cos(var(--lean)) - sin(var(--t)) * var(--squash) * sin(var(--lean)));
+  --y: calc(cos(var(--t)) * sin(var(--lean)) + sin(var(--t)) * var(--squash) * cos(var(--lean)));
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0 -24px;
+  /* closer ones pass in front */
+  z-index: calc(50 + 90 * var(--r) * sin(var(--t)));
+  color: var(--text);
+  transform: translate(calc(var(--d) * var(--x)), calc(var(--d) * var(--y)));
+  animation: orbit var(--year) linear infinite;
+  animation-delay: calc(var(--p) * var(--year) * -1);
+}
+
+.planet span {
+  position: absolute;
+  top: 52px;
+  left: 50%;
+  width: max-content;
+  max-width: 110px;
+  transform: translateX(-50%);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+}
+
+.planet::before {
+  --lx: calc(50% - 38% * var(--x));
+  --ly: calc(50% - 60% * var(--y));
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: scale(calc(1.05 + 0.2 * sin(var(--t))));
+}
+
+.planet:hover {
+  text-decoration: none;
+}
+
+.planet[href="#homepage"] { --r: 0.33; --p: 0; --year: 143s; }
+.planet[href="#budget-breakdown"] { --r: 0.40; --p: 0.14; --year: 190s; }
+.planet[href="#design-process"] { --r: 0.26; --p: 0.3; --year: 100s; }
+.planet[href="#system-diagrams"] { --r: 0.47; --p: 0.43; --year: 243s; }
+.planet[href="#software"] { --r: 0.33; --p: 0.5; --year: 143s; }
+.planet[href="#electrical"] { --r: 0.40; --p: 0.64; --year: 190s; }
+.planet[href="#mechanical"] { --r: 0.26; --p: 0.8; --year: 100s; }
+
+@keyframes orbit {
+  from { --t: 0deg; }
+  to { --t: 360deg; }
+}
+
+.credit {
+  margin: 1rem 0 0;
+  color: var(--dim);
+  font-size: 0.85rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.gallery .big {
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 9;
+}
+
+.gallery img,
+.gallery video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #000;
+}
+
+.gallery video {
+  object-fit: contain;
+}
+
+.gallery .cad {
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (max-width: 1039px) {
+  /* no orbiting on small screens, just a grid */
+  .system {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem 0.4rem;
+    width: auto;
+    height: auto;
+    padding: 0 0.6rem;
+    margin: 1.5rem auto;
+    max-width: 700px;
+  }
+
+  .orbits {
+    display: none;
+  }
+
+  .star {
+    position: relative;
+    top: 0;
+    left: 0;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-bottom: 0.5rem;
+    transform: none;
+  }
+
+  .planet {
+    position: relative;
+    top: 0;
+    left: 0;
+    justify-self: center;
+    margin: 0 0 34px;
+    transform: none;
+    animation: none;
+  }
+
+  .planet::before {
+    --lx: 50%;
+    --ly: 22%;
+    transform: none;
+  }
+
+  .planet span {
+    max-width: 80px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 700px) {
+  header {
+    position: static;
+  }
+
+  section {
+    margin: 1rem 0.6rem 2rem;
+    padding: 1.5rem 1rem;
+    overflow-x: auto;
+    scroll-margin-top: 10px;
+  }
+
 }
 
 
+/* each section opens like its own page, the start page is the planets + homepage */
+body:has(section:target) section:not(:target),
+body:not(:has(section:target)) section:not(#homepage),
+body:has(section:target):not(:has(#homepage:target)) .system {
+  display: none;
+}
 
+h1 a {
+  text-decoration: none;
+}
+
+/* previous and next planet, they stay on the edges while you scroll */
+.sides {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 104px;
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+}
+
+.side::before {
+  content: "";
+  width: 56px;
+  height: 56px;
+  transition: transform 0.2s;
+}
+
+.side:hover::before,
+.side:focus-visible::before {
+  transform: scale(1.15);
+}
+
+.prev::before {
+  --lx: 72%;
+}
+
+.prev span::before {
+  content: "\2039\00a0";
+}
+
+.next span::after {
+  content: "\00a0\203a";
+}
+
+/* only when there is room next to the text, otherwise they sit at the bottom */
+@media (min-width: 1240px) {
+  .sides {
+    margin: 0;
+  }
+
+  .side {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .prev {
+    left: max(8px, calc(50% - 640px));
+  }
+
+  .next {
+    right: max(8px, calc(50% - 640px));
+  }
+}
+
+/* names in a row under the team photo */
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.2rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* for people who turn animations off */
+@media (prefers-reduced-motion: reduce) {
+  .planet,
+  .planet::before,
+  .side::before,
+  .star::before,
+  .star::after,
+  .side[href="#gallery"]::before {
+    animation: none;
+  }
+}

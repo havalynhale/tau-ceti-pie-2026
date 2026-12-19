@@ -1,0 +1,7 @@
+dependencies:
+  idf: ">=5.3"
+  # servo driver, thinks the clock is 25 MHz so we set the prescaler in servos.cpp
+  esp-idf-lib/pca9685: "^1.0.9"
+  # pca9685 needs these too
+  esp-idf-lib/i2cdev: "^2.3.0"
+  esp-idf-lib/esp_idf_lib_helpers: "*"

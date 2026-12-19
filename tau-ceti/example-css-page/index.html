@@ -3,47 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Principles of Integrated Engineering (PIE) Example Project Page</title>
+    <title>Tau Ceti</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>        
 </head>
 <body>
 
   <header>
-    <h1>Principles of Integrated Engineering (PIE) Example Project Page</h1>
+    <h1><a href="#">Tau Ceti</a></h1>
     <nav>
       <ul>
         <li><a href="#homepage">Homepage</a></li>
         <li><a href="#budget-breakdown">Budget Breakdown</a></li>
-        <li><a href="#data-energy-flow">Data and Energy Flow</a></li>
+        <li><a href="#design-process">Design Process</a></li>
+        <li><a href="#system-diagrams">System Diagrams</a></li>
         <li><a href="#software">Software</a></li>
         <li><a href="#electrical">Electrical</a></li>
         <li><a href="#mechanical">Mechanical</a></li>
-        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#gallery">Gallery</a></li>
       </ul>
     </nav>
   </header>
   
 
+<!-- tau ceti system, star goes to the gallery and planets go to the sections -->
+<nav class="system" aria-label="Tau Ceti system">
+    <svg class="orbits" viewBox="0 0 1000 400" aria-hidden="true">
+        <ellipse cx="500" cy="200" rx="260" ry="104" />
+        <ellipse cx="500" cy="200" rx="330" ry="132" />
+        <ellipse cx="500" cy="200" rx="400" ry="160" />
+        <ellipse cx="500" cy="200" rx="470" ry="188" />
+    </svg>
+    <a class="star" href="#gallery">Gallery</a>
+    <a class="planet" href="#homepage"><span>Homepage</span></a>
+    <a class="planet" href="#budget-breakdown"><span>Budget Breakdown</span></a>
+    <a class="planet" href="#design-process"><span>Design Process</span></a>
+    <a class="planet" href="#system-diagrams"><span>System Diagrams</span></a>
+    <a class="planet" href="#software"><span>Software</span></a>
+    <a class="planet" href="#electrical"><span>Electrical</span></a>
+    <a class="planet" href="#mechanical"><span>Mechanical</span></a>
+</nav>
+
 <section id="homepage">
-    <h2>Homepage (High-Level Overview)</h2>
-    <h3>Project Title</h3>
-    <blockquote>PIE Example</blockquote>
-    
+    <h2>Homepage</h2>
+
     <h3>Team Members</h3>
-    <ul>
-        <li><strong>PIE Instructors</strong> - webpage design</li>
-        <li><strong>PIE CAs</strong> - webpage support</li>
+    <a href="media/team.jpg"><img src="media/team.jpg" alt="Kiran Collins, Havalyn Hale, Harlow Ton-That and Rachael Lantner with Rocky"></a>
+    <ul class="team">
+        <li>Kiran Collins (she/her)</li>
+        <li>Havalyn Hale (she/her)</li>
+        <li>#1 Fire Hazard (he/him)</li>
+        <li>Harlow Ton-That (he/him)</li>
+        <li>Rachael Lantner (she/her)</li>
     </ul>
 
-    <h3>Project Summary</h3>
-    <p>This page is available for students who need to learn how CSS and html pages work in GitHub Pages folders.</p>
+    <h3>Overview</h3>
+    <p>Project Hail Mary, a movie released in 2026, captured our attention. As a result, we built the alien main character, Rocky, for our PIE final project. In the movie, Rocky was a puppet. We wanted to make him into a “real boy.” For this project, our main objective was to create a walking robot that looked like the puppet version. We first tried three legs, then when balancing proved to be tricky, we went to four. Each leg has a hip, shoulder, and knee.</p>
 
-    <h3>Final Product Image</h3>
-    <div class="image-container">
-        <img src="media/pie-time.jpg" alt="Final Product Image">
-    </div>
+    <p>For Rocky’s fifth leg, we wanted to make it do his most-loved motions—including his thumbs down (which is part of why fans love him; he is attempting to do a thumbs up) and “fist my bump” (which consists of him putting his hand out for a fist bump). However, as our main goal was to make him walk, we decided to omit his fifth leg in favor of achieving our main goal. We somewhat succeeded at this goal. He walked forward using a crawl gait for a short time, then he burnt out one of his servos. After replacing his servo, we didn’t want him to fry another one, so instead we pivoted to making him dance.</p>
+
+    <p>For this project, we made two prototypes. “Pebble 1” was used to see if having three legs worked (which it didn't) and then “Pebble 2” (who has four legs and walked using a crawl gait) was used to work out any issues before we went to the larger scale Rocky is at.</p>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#gallery"><span>Gallery</span></a>
+        <a class="side next" href="#budget-breakdown"><span>Budget Breakdown</span></a>
+    </nav>
 </section>
 
 <hr>
@@ -51,338 +75,319 @@
 <section id="budget-breakdown">
     <h2>Budget Breakdown</h2>
 
-    <h3>Overview</h3>
-    <p>Summary of how the $250 budget was allocated.</p>
+    <h3>BOM</h3>
+    <p>Note: Some items such as servos and buck converters were purchased in packs with multiple of the same item. The # used column indicates how many were used out of that pack. For smaller items such as zip ties, nuts, wire, etc, an estimation of items used is given with an estimated cost. The cost for purchased items is the cost that they were at purchase, but the storefront links may show a different number due to shifting prices. Found/free materials are assigned an estimated cost.</p>
 
-    <h3>Table of Components</h3>
+    <a class="button" href="media/PIE%20Final-Budget.xlsx">BOM spreadsheet</a>
+
     <table>
         <thead>
-            <tr>
-                <th>Component</th>
-                <th>Description</th>
-                <th>Link</th>
-                <th>Unit Cost</th>
-                <th>Units</th>
-                <th>Cost</th>
-            </tr>
+            <tr><th>Component Name</th><th># used</th><th>Purchased Total</th><th>Found total</th><th>Product Link</th></tr>
         </thead>
         <tbody>
-            <tr>
-                <td>PCA9685 16-channel servo driver</td>
-                <td>16 channel servo driver</td>
-                <td><a href="https://www.microcenter.com/product/639725/inland-ks006516-channel-12-bit-pwm-servo-driver-i2c-interface">Microcenter Link</a></td>
-                <td>$11.99</td>
-                <td>1</td>
-                <td>$11.99</td>
-            </tr>
-            <tr>
-                <td>80 KG Servo</td>
-                <td>joint servos</td>
-                <td><a href="https://www.amazon.com/GoolRC-Digital-Torque-Waterproof-Replacements/dp/B0B5H4MWZG">Amazon Link</a></td>
-                <td>$31.98</td>
-                <td>1</td>
-                <td>$31.98</td>
-            </tr>
-            <tr>
-                <td>25 KG Servo</td>
-                <td>body servos</td>
-                <td><a href="https://www.amazon.com/RCmall-Digital-Waterproof-Robotic-Crawler/dp/B09PZSR2Q3">Amazon Link</a></td>
-                <td>$45.56</td>
-                <td>1</td>
-                <td>$45.56</td>
-            </tr>
-            <tr>
-                <td>40 KG Servo</td>
-                <td>foot servos</td>
-                <td><a href="https://www.amazon.com/DS3240-Waterproof-Digital-Servo-Torque/dp/B0DCGD4D6Y">Amazon Link</a></td>
-                <td>$56.88</td>
-                <td>1</td>
-                <td>$56.88</td>
-            </tr>
-            <tr>
-                <td>Servo Horns</td>
-                <td>servo horns</td>
-                <td><a href="https://www.amazon.com/Honbay-Aluminum-Standard-Airplane-Hop-up/dp/B09CT7QK6C">Amazon Link</a></td>
-                <td>$6.99</td>
-                <td>1</td>
-                <td>$6.99</td>
-            </tr>
-            <tr>
-                <td>Fuse Block</td>
-                <td>fuse block</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>80 KG Servo</td>
-                <td>joint servos</td>
-                <td><a href="https://www.amazon.com/GoolRC-Digital-Torque-Waterproof-Replacements/dp/B0B5H4MWZG">Amazon Link</a></td>
-                <td>$31.98</td>
-                <td>3</td>
-                <td>$95.94</td>
-            </tr>
-            <tr>
-                <td>Car Fuses Assortment Kit</td>
-                <td></td>
-                <td><a href="https://www.amazon.com/dp/B0F8ZW71SY">Amazon Link</a></td>
-                <td>$9.49</td>
-                <td>1</td>
-                <td>$9.49</td>
-            </tr>
-            <tr>
-                <td>11.1V 5200mAh 50C 57.72Wh</td>
-                <td></td>
-                <td><a href="https://www.amazon.com/Zeee-5200mAh-50C-11-1V-Compatible/dp/B07CWS1HC5">Amazon Link</a></td>
-                <td>$31.24</td>
-                <td>1</td>
-                <td>$31.24</td>
-            </tr>
-            <tr>
-                <td>Round Servo Horn 25T</td>
-                <td></td>
-                <td></td>
-                <td>$6.99</td>
-                <td>1</td>
-                <td>$6.99</td>
-            </tr>
-            <tr>
-                <td>Buck Converters</td>
-                <td></td>
-                <td><a href="https://www.amazon.com/dp/B0BY2NCXTR">Amazon Link</a></td>
-                <td>$19.99</td>
-                <td>1</td>
-                <td>$19.99</td>
-            </tr>
-            <tr>
-                <td>Inline Fuse Holder 12AWG</td>
-                <td></td>
-                <td><a href="https://www.amazon.com/Inline-Fuse-Holder-Waterproof-XIOGZAXI/dp/B0C9V2SW8K">Amazon Link</a></td>
-                <td>$6.78</td>
-                <td>1</td>
-                <td>$6.78</td>
-            </tr>
-            <tr>
-                <td>Lever Wire Connector</td>
-                <td></td>
-                <td></td>
-                <td>$7.99</td>
-                <td>1</td>
-                <td>$7.99</td>
-            </tr>
-            <tr>
-                <td>Switches</td>
-                <td></td>
-                <td></td>
-                <td>$5.99</td>
-                <td>1</td>
-                <td>$5.99</td>
-            </tr>
-            <tr>
-                <td>switchs tax</td>
-                <td></td>
-                <td></td>
-                <td>$0.87</td>
-                <td>1</td>
-                <td>$0.87</td>
-            </tr>
-            <tr>
-                <td>24 x 36 Chipboard</td>
-                <td></td>
-                <td></td>
-                <td>$3.99</td>
-                <td>10</td>
-                <td>$39.90</td>
-            </tr>
-            <tr>
-                <td>18 x 24 1/8in Birch Plywood</td>
-                <td></td>
-                <td></td>
-                <td>$6.79</td>
-                <td>5</td>
-                <td>$33.95</td>
-            </tr>
-            <tr>
-                <td>battery tax</td>
-                <td></td>
-                <td></td>
-                <td>$1.75</td>
-                <td>1</td>
-                <td>$1.75</td>
-            </tr>
-            <tr>
-                <td>fuse holder tax</td>
-                <td></td>
-                <td></td>
-                <td>$0.97</td>
-                <td>1</td>
-                <td>$0.97</td>
-            </tr>
-            <tr>
-                <td>Wire connectors</td>
-                <td></td>
-                <td></td>
-                <td>$0.50</td>
-                <td>1</td>
-                <td>$0.50</td>
-            </tr>
-            <tr>
-                <td>12AWG Silicone Wire 10ft</td>
-                <td></td>
-                <td></td>
-                <td>$7.98</td>
-                <td>1</td>
-                <td>$7.98</td>
-            </tr>
-            <tr>
-                <td>18 x 24 1/4in Birch Plywood</td>
-                <td></td>
-                <td></td>
-                <td>$11.04</td>
-                <td>2</td>
-                <td>$22.08</td>
-            </tr>
-            <tr>
-                <td>15A fuse</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>4</td>
-                <td>$5.99</td>
-            </tr>
-            <tr>
-                <td>3A fuse</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>1</td>
-                <td>$5.99</td>
-            </tr>
-            <tr>
-                <td>3S LiPo 4000 mAh/11.1 V</td>
-                <td></td>
-                <td><a href="http://rcbattery.com/">rcbattery.com Link</a></td>
-                <td>$24.99</td>
-                <td>1</td>
-                <td>$24.99</td>
-            </tr>
-            <tr>
-                <td>20 A 300 W Adjustable Buck Module</td>
-                <td></td>
-                <td></td>
-                <td>$15.00</td>
-                <td>4</td>
-                <td>$60.00</td>
-            </tr>
-            <tr>
-                <td>LM2596 3 A Buck Module</td>
-                <td></td>
-                <td></td>
-                <td>$6.76</td>
-                <td>1</td>
-                <td>$6.76</td>
-            </tr>
+            <tr><th colspan="5">Purchased Electrical</th></tr>
+            <tr><td>Battery 11.1V 5200mAh 50C 57.72Wh</td><td>1</td><td>$29.74</td><td></td><td><a href="https://www.amazon.com/Zeee-Batteries-Connector-Helicopter-Quadcopter/dp/B0972RKJDS/ref=sr_1_6?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9.0_sMaMxATmWgoK7imrt9OhmODxUdrXC14ocgJbJLpXmj_d0bkdm8sB8q7LvKozN96gBnRanRodcHvXm-ziQBmSlL-L8-blumeijhZHHmDfBGJ9ZcQ5hWDgKMqTvDShGYTQIUUCxHFCLJgaj7qkfNQvfdOyPr0i2etnNuDfXOW9EE-KjuIpELit-oZldPZCaXquMAenFqil6_MKcFMMG87ZNKwoCM3XgBZkrYkNBWo9b_2_L6wSOoR7ZOl0OThV_FFUrAMV6lfWbosOhn_B9JRzMhA7JPyjtr469MhKBErqs._T28BFvnCY0j-unYd2yLnogACDfqTM8cSsd5cGq2FlE&amp;dib_tag=se&amp;keywords=11.1v+5200mah+battery&amp;plpRedirect=mhFallback&amp;qid=1797605755&amp;sr=8-6">Link</a></td></tr>
+            <tr><td>PCA9685 16-channel servo driver</td><td>1</td><td>$15.88</td><td></td><td><a href="https://www.microcenter.com/product/613661/adafruit-industries-16-channel-12-bit-pwm-servo-driver">Link</a></td></tr>
+            <tr><td>Lever Wire Connectors</td><td>7</td><td>$8.49</td><td></td><td><a href="https://www.amazon.com/Connector-Splitter-Splicing-Terminal-Connectors/dp/B0GSDZN6MV/ref=mp_s_a_1_4?crid=1FD86903RXPL&amp;dib=eyJ2IjoiMSJ9.kgwvCQTzxh2uK_mREXanbGvi_5hN49JNWR7_zhF4caRs5leEb-O8KV_wGSo3O7GI28fwEhxmwKgtSx7YAw2AA3_sFfT6kt2IROgM7th82rfz-df76jf04_optvHKGxNzFYFc9GzKj53PiRuUqfvqa06Qg9FZ8yHm7166o-ZXCPmJQhDTEJYdWHSm6X7Q3zsARDxy-OKzbTJPsofX9iKAQA.W-Xi47fE57aj6Z_ruD1XjchEyhpAfN-v6ndDHw1VahM&amp;dib_tag=se&amp;keywords=15+pcs+5-way+wire+connectors+32+A&amp;qid=1795363474&amp;sprefix=15+pcs+5-way+wire+connectors+32+a%2Caps%2C181&amp;sr=8-4">Link</a></td></tr>
+            <tr><td>Power switch</td><td>1</td><td>$5.99</td><td></td><td><a href="https://www.amazon.com/Waterproof-Toggle-Switch-Marine-Automotive/dp/B0G43TJSKK/ref=sr_1_8?crid=6NY0ZG4H4RPM&amp;dib=eyJ2IjoiMSJ9.7VZCQHwQ_wOYNwAHGFd2YrxnmW_Vk2iNj959M60-Ur-qKj-zQsRSBzA0FUOMYv-bWx-edDrIGniFzzJMoSdZJgg5bHHKlXrdMyZEvo7DB24uwtJ_r6Sz3CJtfx2g72zwDTitosIjpiZkP37fUsgwty1oGQRnmFQs7G8Aq578cZSV28xsl7RORXtAuMHOEy1dubp0bdC5LQqzXJ8dV5EFdbgk6XgMZEN6aoiUXsqxUu4.vw4s4weL-iZFtD3D28-QqEKbD9_yvkTdLekHNqZSV1E&amp;dib_tag=se&amp;keywords=30%2Bamp%2Btoggle%2Bswitch%2B12v%2BSPST&amp;qid=1796267688&amp;refinements=p_36%3A-800&amp;rnid=386419011&amp;sprefix=30%2Bamp%2Btoggle%2Bswitch%2B12v%2Bspst%2Caps%2C212&amp;sr=8-8&amp;th=1">Link</a></td></tr>
+            <tr><td>Buck Converters</td><td>4</td><td>$19.99</td><td></td><td><a href="https://www.amazon.com/dp/B0BY2NCXTR?lv=shuf&amp;nsdOptOutParam=true&amp;keywords=3pcs%2B20A%2B300W%2BCC%2BCV%2BStep%2BDown%2BModule%2BAdjustable%2BDC%2B6-40V%2Bto%2B1.2-36V%2BVoltage%2BRegulator%2BBuck%2BConverter%2BConstant%2BCurrent%2BPower%2BSupply%2BModule&amp;th=1&amp;dib_tag=se&amp;dib=eyJ2IjoiMSJ9.MpP-O8NHTdD2s1RwKXZAI3x3dxAEdpb3spD9trfN392GGnPgKozqu06ub6tVtTxDXb3CNBRHL-HFKiSi2s4lJvRL5_2yRqLwMwgjpkNRERugS-QKZfUjRG36rKmmnqGK-8XkzjwfdZyjC1OE-f-P8smoDRCrOqqiTI4iD5OqZFqmwnK73EFj4sg-ar2hSgsZ4ury7cObyoZIekaBabD6CJTQEB6tzuat8LRQKneqCFo.pXZ_bVDuNMnpePJ6-6tkayVWeu__v3Xx9LeScbqnWEA&amp;qid=1794934074&amp;sr=8-11&amp;channelId=500&amp;plpRedirect=mhFallback">Link</a></td></tr>
+            <tr><td>Inline Fuse Holder 12AWG</td><td>1</td><td>$6.78</td><td></td><td><a href="https://www.amazon.com/Inline-Fuse-Holder-Waterproof-XIOGZAXI/dp/B0C9V2SW8K/ref=sr_1_6?dib=eyJ2IjoiMSJ9.zdM_bUBfN8-KyQTO_9NstzJGs0QNwqSuOm-kKk-F8Ft6SmylV9a6K3KmoyxI03oJE7ob-U68kDKloMtcN4WTdUlLWoa64AJG8S4C4cYEurUKoM5B8zA46-cRQbVgiakfXSjF_upKS0P440Kb274LZPCiFKbU5bHVv7vEz2p2JTFFQvBafXyGWi2w3H97KWjblAiaGtvSxueFtU8ngtTApWorhXIRcKRmW_TM8X45cPI.uUx0it_qJAgVjQpHQqO0mnCko_IkU5YqR3zQRkAbnZw&amp;dib_tag=se&amp;keywords=12%2Bawg%2Bfuse%2Bholder&amp;qid=1795193101&amp;sr=8-6&amp;th=1">Link</a></td></tr>
+            <tr><td>Fuses</td><td>7</td><td>$9.49</td><td></td><td><a href="https://www.amazon.com/dp/B0F8ZW71SY?lv=shuf&amp;crid=1EGYTHOY39IQO&amp;keywords=fuses&amp;sprefix=fuses%2Caps%2C201&amp;th=1&amp;dib_tag=se&amp;dib=eyJ2IjoiMSJ9.BgD2h1Yt-wvYH23iO3kULOzyhWb8Nsf84414i-sTqIUtZR_d3p5h_il2K2SdTdIChk4ymy1jGULlnLv_8OnAN2L05_AhBX16BHc7rTBfFgyxGJmJWMNNU4lQLB2H3ngJLot-F36UbVL_tYS24GvIPka3uNzf1Cv84URTPCavWxfR-SZF1C4OAZJH7bKiieEMKMtEdMK1gnDLRSJ7QZ_l0w2kx1C09Fuq2KoQY9t2VDM.le0iQCj1F19-4Pq8Wgk-pxg6VyaTbm8O1wtXCuiYAY4&amp;qid=1794934676&amp;sr=8-7&amp;channelId=500&amp;plpRedirect=mhFallback">Link</a></td></tr>
+            <tr><td>Solid core wire</td><td>1</td><td>$15.93</td><td></td><td><a href="https://www.amazon.com/Electrical-Building-Insulation-Residential-Industrial/dp/B0G139PD39/ref=sr_1_6?crid=2KDN3CZF8HJTU&amp;dib=eyJ2IjoiMSJ9.QJAUKyfxeBg8mqMd3ea9unTx_vpe0ajTD9pI8Mz8mjtd4OX_mgEqeYcDQHeXTcJFebyTldvUiONGWbGw9xbXdfxPq9vM9DO0vfmwA9IihWWwO7zCUeOht0_nfQ5MvoN3OoZgMJzWe-nfMQKkM-Y7cJjLQ0uZweVemCjdff8bMUHRrGE5D8Vxlf0THncDzMa-FylPRCHZMmVjyl194_UZIPIiQPGXpZ61zh65DHgnMOrNCERr52Z_zZkQEA80mdXT9QT_55bY7tRIuq2lH0zMib5Usv5aqnEAO4JbqGNKqhU.fwGpEFrBF6xOrdP0fipZ6KgKdiGmrWv7zGHOIshJm5o&amp;dib_tag=se&amp;keywords=thhn%2Bwire%2B14%2Bgauge%2B25ft%2Byddecw%2Bstore&amp;qid=1797606111&amp;sprefix=thhn%2Bwire%2B14%2Bgauge%2B25ft%2Byddecw%2Bstore%2Caps%2C136&amp;sr=8-6&amp;th=1">Link</a></td></tr>
+            <tr><td>12AWG Silicone Wire 10ft</td><td>1</td><td>$7.98</td><td></td><td><a href="https://www.amazon.com/Kenhihi-Silicone-Wire10ft-Flexible-Stranded/dp/B0D968VXCT/ref=sr_1_9?crid=1R9QW4XEQT9TI&amp;dib=eyJ2IjoiMSJ9.PdOCtzTPTAdN4UJzb_LqTf1KIjg-3B7a77NvWDqde1S907PyR5QK2QG8USEZiK_elUQur0Pw4vwDJGt1tuYzm51IEctOCRSzMHfTnv5orfS3kttNvM4cuMuaZxyz5wfCjmxQKY1LjrVy9nFXKDs4u2MjLUcPG9_sErW8mv7xmTuCmMWN1MHlOINk3Uu9jDZ0nYwjovHqubg6clPQgsxU3OxFc2l__-4BjX1-1AYImbpW1uQGk6kY_RsTDHOklqWfjrMIJDEm84C3ws0Qa4_hEHjT10suX_dgIov8WK4Yukk.Ms9qQ3d0JKv_tTS8NFHIvNJEQxdnvgRsR99ab0MAW3U&amp;dib_tag=se&amp;keywords=12%2BAWG%2Bsilicone%2Bwire%2Btinned%2Bcopper&amp;qid=1796268030&amp;refinements=p_36%3A-1600&amp;rnid=1243644011&amp;sprefix=12%2Bawg%2Bsilicone%2Bwire%2Btinned%2Bcopper%2Caps%2C125&amp;sr=8-9&amp;th=1">Link</a></td></tr>
+            <tr><th colspan="5">Found Electrical</th></tr>
+            <tr><td>Fuse Block</td><td>1</td><td></td><td>$59.99</td><td><a href="https://strobesnmore.com/products/blue-sea-system-fuse-block-6-circuits-with-negative-bus-and-cover">Link</a></td></tr>
+            <tr><td>ESP32</td><td>1</td><td></td><td>$8.99</td><td><a href="https://www.amazon.com/dp/B07WCG1PLV?plpRedirect=mhFallback&amp;ref=clp_cat_related_p_2&amp;th=1">Link</a></td></tr>
+            <tr><td>IMU</td><td>1</td><td></td><td>$3.00</td><td><a href="https://www.amazon.com/GY-521-Accelerometer-Gyroscope-Converter-Interface/dp/B0HDTWF4XQ/ref=sr_1_4?crid=3RMREK57UXQ5Z&amp;dib=eyJ2IjoiMSJ9.AtqtrryWpdb_mYi0rA_BZCgz_Rc4REMkeaGRwJO_Pu6Mm4kXT73R9K_g5f6Ywj359zH3-LbaF6CGeeJ1G3RvKjFhbHYl7Qf1-6OFFw-uWEpgwcUb5vacJJprGS5MyCIwRyy9I5bQZB4EFY47MQ_PGDQ6K1PnWRDVTfISebTAMRcPjPBIIDb2iaU3fGZCCdr37GvTfZXj1lviQdRrWhBiJ2Ke44dPkCIlb9ketJVq1aA.zc68LBplKnQeg8S8PVp_2Pzx5TLQf6esKCkdws6UxbU&amp;dib_tag=se&amp;keywords=imu&amp;qid=1797472350&amp;sprefix=imu+%2Caps%2C227&amp;sr=8-4">Link</a></td></tr>
+            <tr><td>mini buck</td><td>1</td><td></td><td>$1.50</td><td><a href="https://www.amazon.com/Seloky-Converter-Adjustable-Electronic-Stabilizer/dp/B0DBVYP91F/ref=sr_1_12?dib=eyJ2IjoiMSJ9.km3DH9JPreiE7J1_jv0f09zHFxrA82EfuOTkI7XUQwv61xSZStH_Ifnyf9epYYw8Zw5M-2s0beXYc3mD1kP-M86Yb25Im0aPfjgrvQfLOcRj_IsetYbaHLnjaKSTvGXDf64nMWduk3rX5NXa13s4yBJKx2ah2xJLMOv8oWoL_7vpDIP-i5Q124YMWNLuythOaVpCakClR8ZZfkQwMj0rPlKJCphTvLn_aqFHU3nTp00.ChimVFUTvsrVHYrsuurNjWc338Vs4Fqiv52FjMVXABw&amp;dib_tag=se&amp;keywords=buck%2Bconverter&amp;qid=1797472407&amp;sr=8-12&amp;th=1">Link</a></td></tr>
+            <tr><td>Lever Wire Connectors 1 in 1 Out</td><td>1</td><td></td><td>$0.30</td><td><a href="https://www.amazon.com/AEDIKO-Connectors-Conductor-SPL-1-Electrical/dp/B0FW4YLG68/ref=sr_1_14?crid=31B1BA62L2KQT&amp;dib=eyJ2IjoiMSJ9.yUuttODd6L2grgUIOeDHv3Gc0Bg-43HP-WypAAG16Z_JNbnHcZObq0h6uE3G0q9luJDPoiNXu9MEa1WmmTeJATsf0922-3fbbfiYFlq2p3oVDIsKGa6-rR4B4QThhImQTf3vi9ncQDrEzvg6tcxDWZK4awhsNV66L_BgoA1YwlUAl27KMBO84OIPmGsjE_Bbqv82fuz9fNQQspr756tgMBEtwBC-4PXDGf5--OkhittoUMkpPODE6boH30cWiZ1l-UzgVbIA4loOEAuGG-pI7FPNwt-2TsRohXCHX8JbZ1c.nD3znXsBXWjyH0gJIb0FY6J2mOe2mp3e6LUAdWVs_-A&amp;dib_tag=se&amp;keywords=Lever%2BWire%2BConnectors%2C%2B1%2BConductor&amp;qid=1797472566&amp;s=industrial&amp;sprefix=lever%2Bwire%2Bconnectors%2C%2B1%2Bconductor%2Cindustrial%2C120&amp;sr=1-14&amp;th=1">Link</a></td></tr>
+            <tr><td>jumper wires</td><td>30</td><td></td><td>$6.28</td><td><a href="https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_3?crid=LMFRH1ZDIZD0&amp;dib=eyJ2IjoiMSJ9.tjHxIQLJsk16_0YVtUGN6dk_s79nQThCHUIBMhVcn7DgoMuHhtTgomKt5wVplgA_HekrvCXGpmcw2TrFGBvIE0kOEuTv9D8DAb0jdmgMIAStq1JRKQWlQaIWSQu1yfq_KtYmU3RBNnKPzCcrqjvrIy5Tg2iQexQRNEj6BwB3UdtDRVB2-7zJP7VyGWESQYMJbpYLobzi0HxnolgHY1hqRjHswF5ErGJx9y8JBXb9b3_OzffP4WeBchPRX0Q1g9FVvPfNwcXHZTqQH0p20Ib6VJ5xVXptFllkm_7OBjmwA7Y.dmiE2gpXJwSb2gdJLU9tPnjJ6k-BX7G5HUK4NSbbf18&amp;dib_tag=se&amp;keywords=jumper%2Bwires&amp;qid=1797472624&amp;s=industrial&amp;sprefix=jumper%2Bwires%2Cindustrial%2C150&amp;sr=1-3&amp;th=1">Link</a></td></tr>
+            <tr><td>zip ties</td><td>50</td><td></td><td>$2.50</td><td><a href="https://www.amazon.com/Hmrope-Premium-Plastic-Strength-Self-Locking/dp/B07TG9VMWY/ref=sr_1_11?crid=LF7ROZ2SGW7K&amp;dib=eyJ2IjoiMSJ9.3NV5Cg_epCRyKTXu-t62QoMxPD2dcVUV4mZ4lDRmBdjMUwUwG9NUL5fTyWjx0dGIaxiNVGtrkkIKyBQKZPqGlVRAwg_M0Em92ZITI56RAB7cC63_eLKl6NVqm72_xtMnT_pcZS07Bn6gUBmRR7BKVMoF2arEBfVO7ofen61GDFa-SC-ScGhiAtaIRTpNLGNt0wTFw1XSXUH5UvHw6_OMv8rprQwbH-qbmeP9f1JuziIu9EawXZVr4Z6i0Ml1N9L3oI0x1lN9UCMfBHuBoUOOVCGcWkbKX31Ie0TNChB2sTo.P_p_r7EP7bAjL19r9Un5PTmjkiiA6XD4icpvSMUMEm0&amp;dib_tag=se&amp;keywords=zip+ties&amp;qid=1797472654&amp;s=industrial&amp;sprefix=zip+ti%2Cindustrial%2C159&amp;sr=1-11">Link</a></td></tr>
+            <tr><td>Shrink wrap</td><td>25</td><td></td><td>$0.30</td><td><a href="https://amazon.com/Ginsco-580-pcs-Assorted-Sleeving/dp/B01MFA3OFA/ref=sr_1_4?crid=18ZBC0ECYBOU0&amp;dib=eyJ2IjoiMSJ9.afAtOFc0AWv7IewHnY-SslSEWsFMAkuR-HtvvAbNfFrB0HYsCwbpRruf5X9RTyTThNMwASLLlf3wbsQcsjJNrJdWjiKf9shAyHMuNA3pfe_B_qs6EPKS-5T4wTC-Ijnxlnoj4PZotXW4B-ZdiggXJ_uM0zWW6bKW5DxA0vVc-ELsr3a4R_vxFR2-W5OjSyMGkU-FAyebxwPgQ72MkyP4nqhM-0AVHH4lWnxXg4LRrRtURunBrUUtFss6L-20A3V2j4MegGrSQzl4N80Fhtdv04vOCqaMQsYk55Yz-WC5BeQ.TkbiYryI5cuqdeqyNlpXWNPikVzCB3dXOAqm0YhFQCk&amp;dib_tag=se&amp;keywords=shrink+wrap&amp;qid=1797472681&amp;s=industrial&amp;sprefix=shrink+wrap%2Cindustrial%2C171&amp;sr=1-4">Link</a></td></tr>
+            <tr><td>Servo extension wires</td><td>25</td><td></td><td>$11.99</td><td><a href="https://www.amazon.com/Nuofany-Extension-Connectors-Connection-Control/dp/B0FYLD67RX/ref=sr_1_28?crid=149TUZN6Y4CDS&amp;dib=eyJ2IjoiMSJ9.aePJng8-7edH2EQHO3m5gerO2bY86EdEC45i0OF63PVfqcITUgos1aU6XzWPndSiVxyVmMk4Ht3eYgaYmIkaKIHZfzyXuwyZAzp7mdxjJLDC4prSi8ONEs-saT2Kbr5xS5aD6OpzDNc7lDGJ41tgQJ-levtckh2hLDCsbazJBT9p0a4zu5nfQdwzssjs8NXrTpwyDCrMJ-cbOwp-7SbDmoed8ppxt3pDXwbj26H-gg0DSEfUTuV4f4chRRimzLDeQnh6-qiU3BB7kZC-IMj8sFNoeANi30TCP8ACWT5o9VY.w9apmLocxzu_DzT5K1jwCKVIUkS84ckoTYT-zthbemc&amp;dib_tag=se&amp;keywords=servo+extension&amp;qid=1797472762&amp;s=industrial&amp;sprefix=servo+ex%2Cindustrial%2C253&amp;sr=1-28">Link</a></td></tr>
+            <tr><td>Electrical O Ring Crimp Terminals</td><td>20</td><td></td><td>$2.00</td><td><a href="https://www.amazon.com/Disconnect-Electrical-Terminals-Connectors-Assortment/dp/B0BN11BXZV/ref=sr_1_4?crid=3Q6APSNFR7YIJ&amp;dib=eyJ2IjoiMSJ9.EA02w663uTdkR5NWQ6aTNdplOD2sg0_Sky8dDOmdsLUdo7GEiPRhXgSCS7NmKqUzW_5EcxDp-miRoWE4g7m5SLe8ojREbWFi0r80dhfPrYeP1F0N4XC1_BvN3FY6_qQD9Lbb3jGxxa13MFGeUhLU-gLWpJ0xFjRahiMMTnvyAACwqnn_Kf_xj5TRhzKua0LPgeeCXxVLzr0xYJgiSYmp44K2WzzyFXupdC9v1LmelUY.KDaD6xN9BNDplXokHAAv06n0UFEIIDynQR4Ak7GUKU8&amp;dib_tag=se&amp;keywords=circle+wire+connectors&amp;qid=1797472970&amp;sprefix=circle+wire+conn%2Caps%2C180&amp;sr=8-4">Link</a></td></tr>
+            <tr><th colspan="5">Purchased Mechanical</th></tr>
+            <tr><td>Round Servo Horn 25T</td><td>6</td><td>$6.99</td><td></td><td><a href="https://www.amazon.com/dp/B09CT7QK6C?lv=shuf&amp;nsdOptOutParam=true&amp;crid=VJDV3YWM5B6P&amp;keywords=25+teeth+servo+horn+metal+round+d+of+19.91mm&amp;sprefix=25+teeth+servo+horn+metal+round+d+of+19.91mm%2Caps%2C241&amp;dib_tag=se&amp;dib=eyJ2IjoiMSJ9.uBJJZMpnSnW5pEKJeNMCtBwghBI2PoVg_D7eYSgD3Xcnjm2EeqxUssramF6wBrKmyv1amVWq6jbRvA3ga947pIY62B_Q4P-LbV5EXmBL3AQD6V5gAypR11y4KEcXdK8OO3z_9qAkrxcREdAVFYOe5MA72OHgFl1rqi_42Vb_ZT5Qn34Rtc2mZjKI3phCgaVkujjkHGp6i6CFJbG_4gsVjeB96vAGHy7Dys-e_2PtE3uY1ZfA1IJK3izlEHh6ARudWYS6elkxuAr7M6OhxHJ69uBpddDJz9oNi5QTvUCMHPE.KY607BijWG9v6k2MbucGOkUDL7evoLm4fOqXGG_dgvo&amp;qid=1793581733&amp;sr=8-1&amp;channelId=500&amp;plpRedirect=mhFallback">Link</a></td></tr>
+            <tr><td>18 x 24 Chipboard</td><td>10</td><td>$30.00</td><td></td><td><a href="https://makerstock.com/products/eska%C2%AEboard-recycled-white-draft-board?variant=40922642874465">Link</a></td></tr>
+            <tr><td>18 x 24 1/8in Birch Plywood</td><td>4</td><td>$27.16</td><td></td><td><a href="https://makerstock.com/products/baltic-birch-plywood?variant=42110541660257">Link</a></td></tr>
+            <tr><td>80 KG Servo</td><td>1</td><td>$31.98</td><td></td><td><a href="https://www.amazon.com/Stemedu-Digital-Stainless-Steering-Crawler/dp/B0CZ8JW8B1/ref=sr_1_6?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9.sPP490GhgjWO3cdZo32vAiiKeM8ie6GtNXjX4CKsX6Ilci13z8SV_kdwa3xOG7XvcGBGWPSb1TeiEie3qy3BzYiYVIl0ZB-8K4AH_NsitsyGt10hceemNWBxrt3eLnyti9yr0C74SbtQecf-oHEzSFKyX-4WScwZuqA9vxRjXNfqLagXgY4CmoVs4MCnMZ_bqe1Ao4jLshP2MAYj8mRBxl8JhiofPUOzi93UhZhJXq2yIqhd1GpSqLnLd2HuJcKY2IdDDDVTwpAN63UM_hzpZ_tc1G0C5eUh1DAAvhadtNM.vT1HhQo8M_CVRxwAYsmwcSIf391d8ANuxIx9GihZ8fo&amp;dib_tag=se&amp;keywords=80kg%2Bservo&amp;plpRedirect=mhFallback&amp;qid=1797606141&amp;sr=8-6&amp;th=1">Link</a></td></tr>
+            <tr><td>25 KG Servo</td><td>4</td><td>$45.56</td><td></td><td><a href="https://www.amazon.com/dp/B09PZSR2Q3?lv=shuf&amp;crid=24L6SQELQU8YB&amp;keywords=25+kg+servo&amp;sprefix=25+kg+servo%2Caps%2C258&amp;dib_tag=se&amp;dib=eyJ2IjoiMSJ9.-dZxSVH-kCso4eeiuYwjaJ1fbrTaIRS0DnDcG7hWCrNPHOvRAlPq_zZza7E94_p8YgBROLhd1D7Xm7dRJPkXW-F95oXh_sp6wJ_hEPMCog9pEU2kl5NvPvEAwcgno73w99g9Uu3ZvS6ijbim16kzvY5kG1kDfstm5SFwddkKfcR0Snp27y3ksw3S0iRV6_QRV1Eqo3-RlIx1AA9Qi3t7CChYJvvGlpIDGNSilIsheM1r8vjbeA6-zWu8f_7JN_f7s_Pbi83g_if4yfTtZV6fZlLLdS8BiLbwq_9TGxwLE6Y.0Cd1XLXEM5qHloBdle0-GvG126tZxNJ61vHLy3kebdo&amp;qid=1792969834&amp;sr=8-45&amp;channelId=500&amp;plpRedirect=mhFallback">Link</a></td></tr>
+            <tr><td>40 KG Servo</td><td>4</td><td>$56.88</td><td></td><td><a href="https://www.amazon.com/dp/B0DBL8V3P1?lv=shuf&amp;crid=37PDPO7K9FGST&amp;keywords=40+kg+servos+4+pack&amp;sprefix=40+kg+servos+4+p%2Caps%2C248&amp;dib_tag=se&amp;dib=eyJ2IjoiMSJ9.tRi7GyaIB5YJfNxbXpcxVHn5zaiRM-3hSVkGfjU7Z5f4jZwuw9J3RiTTqOGUqbABJqDiYeWFOtYRbE9qC3LJcJo4cfQ1NfMHPEEfxxFBCo3sGvOOmQYE-mYndtYdhYxgeF43UryArxXWwJupZhINDZHvVFuqkw-ETNs0VCoILkqTxM2qFx1voOwdKsSidRxUrdLHtynOh4cn-e41Xs3E03DNgHzKY-JcF8IWr57KgebFag0Uq9G2tMJCm4klPaUTIQ86TiQjzlUzy0sw6vWuHNMBk27n3RN8dg0wlWFVWOg.GEFSSz_RlvZMkSiNG-u_ZFqcauxIqg6f7WJEStaKLhU&amp;qid=1792972273&amp;sr=8-8&amp;channelId=500&amp;plpRedirect=mhFallback">Link</a></td></tr>
+            <tr><th colspan="5">Found Mechanical</th></tr>
+            <tr><td>18x24 1/8inch plywood</td><td>2</td><td></td><td>$15.00</td><td><a href="https://makerstock.com/products/baltic-birch-plywood?variant=42110541660257">Link</a></td></tr>
+            <tr><td>Brown Paint</td><td>1</td><td></td><td>$2.99</td><td><a href="https://www.michaels.com/product/8oz-acrylic-paint-by-craft-smart-10411719">Link</a></td></tr>
+            <tr><td>Half a Filament roll</td><td>1</td><td></td><td>$5.00</td><td><a href="https://www.microcenter.com/product/713904/inland-175mm-pla-basic-3d-printing-filament-100-kg-(220-lbs)-plastic-spool-gray">Link</a></td></tr>
+            <tr><td>6-32 square nuts</td><td>60</td><td></td><td>$13.20</td><td><a href="https://boltdepot.com/Product-Details?product=12900">Link</a></td></tr>
+            <tr><td>6-32 nuts</td><td>30</td><td></td><td>$1.96</td><td><a href="https://boltdepot.com/Product-Details?product=27339">Link</a></td></tr>
+            <tr><td>6-32 bolts</td><td>100</td><td></td><td>$7.99</td><td><a href="https://boltdepot.com/Socket_cap_Stainless_steel_18-8_6-32">Link</a></td></tr>
+            <tr><td>6-32 washers</td><td>30</td><td></td><td>$1.50</td><td><a href="https://boltdepot.com/Product-Details?product=2973">Link</a></td></tr>
+            <tr><td>10-32 bolts</td><td>25</td><td></td><td>$13.25</td><td><a href="https://boltdepot.com/Product-Details?product=15084">Link</a></td></tr>
+            <tr><td>10-32 nuts</td><td>25</td><td></td><td>$1.25</td><td><a href="https://boltdepot.com/Product-Details?product=2646">Link</a></td></tr>
+            <tr><td>2mm bolts</td><td>8</td><td></td><td>$0.72</td><td><a href="https://boltdepot.com/Metric_socket_cap_Stainless_steel_18-8_(A-2)_2mm_x_0.4mm">Link</a></td></tr>
+            <tr><td>4-40 bolts</td><td>8</td><td></td><td>$0.56</td><td><a href="https://boltdepot.com/Socket_cap_Stainless_steel_18-8_4-40">Link</a></td></tr>
+            <tr><td>30mm standoffs</td><td>4</td><td></td><td>$5.00</td><td><a href="https://www.amazon.com/uxcell-Aluminum-Standoff-Quadcopter-Multirotors/dp/B08HL5WXZC/ref=sr_1_4?crid=1IAE5M6J13RI8&amp;dib=eyJ2IjoiMSJ9.ekeXQxaEBBTMxWPSnQ0Mw_TAiBoBz4ySmUW6Dt1xSJEplEEU5H9iVjEs155x9ClZNJIOI1LZY_JKbyUHXWY7KHa-Z-p7y88gwQbfZQJ2h6ExzlygwTF9X1yx2O9TIoIp7WfS1t0AoaygADJ0xUln-5UYWvd1NAkSoTrVLY2TWLSNYYKKu5NnYqGPgsLcYIlu4WRq58DlIIKqDCJFSkdlwRHXbB18kS9x0ZXHBVhPDpM.-NdjKn87WJT1AH0BzHyx1nJrP1QHWelDZF5dZBkyW1A&amp;dib_tag=se&amp;keywords=30mm%2Bstandoff%2Baluminium&amp;qid=1797474417&amp;sprefix=30mm%2Bstandoff%2Baluminium%2Caps%2C149&amp;sr=8-4&amp;th=1">Link</a></td></tr>
+            <tr><td>4mm standoffs</td><td>8</td><td></td><td>$4.98</td><td><a href="https://www.servocity.com/1501-series-m4-x-0-7mm-standoff-6mm-od-6mm-length-4-pack/">Link</a></td></tr>
+            <tr><td>60mm standoffs</td><td>4</td><td></td><td>$6.09</td><td><a href="https://www.servocity.com/1501-series-m4-x-0-7mm-standoff-6mm-od-60mm-length-4-pack/">Link</a></td></tr>
+            <tr><td>double sided tape</td><td>1</td><td></td><td>$5.00</td><td><a href="https://www.amazon.com/Double-Sided-Woodworking-2-Pack-Template/dp/B0FN41S5HX/ref=sr_1_7?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9._GDIoIkeYfvZwSH05cgpAg0VKfDmCznYKcWp2ZP7mWUt2iOevC1cALIQrUzRHl8x2JYTN1AyRcORnOeaD7zc80mxxPhyzpE0cHNMy55zO4nFQMlyTHCSJGeGm2VhohwZvnA-Gih5AvG-bsgwlBWMJq-KxUfl5QxeM156lCDMMa59K6yMpDJshDfsnhCT6sU3uXaVy7XS98lA5FgnE3pSOXMOvkrcojo5vjZiKbjQvkI.yCZ4Aowl8DzzL74VLtIWwasnzcsMcn-Sspgc8QRPlRI&amp;dib_tag=se&amp;keywords=yellow+double+sided+tape&amp;plpRedirect=mhFallback&amp;qid=1797474587&amp;sr=8-7">Link</a></td></tr>
+            <tr><td>dog shoes</td><td>4</td><td></td><td>$28.99</td><td><a href="https://www.amazon.com/QUMY-Protectors-Pavement-Waterproof-Hardfloors/dp/B0B7J25FW4/ref=sr_1_6?dib=eyJ2IjoiMSJ9.C8e6V3p0wVacOaApOUEV5OL-SOlG5WG4Fa8szc6ePNtlj5Tp2PgPKJUq227Ix8O2pmnEuo28KkUJP0ES5CDh2pkUWAFJIdUPhrFexJ4mK7HDlK8wBYJe1ni9_l7eZENJEHb0OBxtbhKg8DbSNZl4tuLGLK8O7J07pAL0e6-vPJK1X6qW-6UcDRZXVaY7Y_LmpvOyW92FNvXFWWPXeSijSxFQ7pcoUSoxAAzmZrHLrdXCIb5W_hmaKOiW4f534tB9yqYsVegfYFrw-DSqv92X1AQVx1FwWkoftaQHh2fRbhY.DXqsXdgWUTixtBWPsCPQQZatpCzvyFHHhtcXxWxFjck&amp;dib_tag=se&amp;keywords=dog%2Bshoes&amp;qid=1797474639&amp;sr=8-6&amp;th=1">Link</a></td></tr>
+            <tr><td>Servo Horns</td><td>6</td><td></td><td>$6.99</td><td><a href="https://www.amazon.com/Honbay-Aluminum-Standard-Airplane-Hop-up/dp/B09CT7QK6C/ref=sr_1_6?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9.m44txXimoIl0vAkVFdbhUkEHYrVVsLzVOlsApQaOSowhzrIXQ0JmdwLlHRKUF66y23Nao24GQhu9dVlRiOueqUf2cSU6RB7kLC6n242OMmh1jLn8FoDCkhKVOXyOHNw9ZnvrF4cMnC4hjMoCt-aggG6WssoBiHtzKu9rG-dg24gSGp1pUC3BBi7Ol_0kCHOlTOogt7Ozr8UvBGkbGnTsbDvDYur3zA2pCCQqAqV7Uc5CuZ8OsAT1Ab6GSthPaegV3rFRc4i4_tqmb7q8KpZa94epyHQ1fhCy5Ll_BOv4-wU.vKOj3ZEU8u_nXm-UD9zeiFJ_gfhJpE5MMmYPZ7NMvfA&amp;dib_tag=se&amp;keywords=25+tooth+servo+horn&amp;plpRedirect=mhFallback&amp;qid=1797474683&amp;sr=8-6">Link</a></td></tr>
+            <tr><td>80 KG Servo</td><td>3</td><td></td><td>$104.97</td><td><a href="https://www.amazon.com/Stemedu-Digital-Stainless-Steering-Crawler/dp/B0CZ8JW8B1/ref=sr_1_6?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9.sPP490GhgjWO3cdZo32vAiiKeM8ie6GtNXjX4CKsX6Ilci13z8SV_kdwa3xOG7XvcGBGWPSb1TeiEie3qy3BzYiYVIl0ZB-8K4AH_NsitsyGt10hceemNWBxrt3eLnyti9yr0C74SbtQecf-oHEzSFKyX-4WScwZuqA9vxRjXNfqLagXgY4CmoVs4MCnMZ_bqe1Ao4jLshP2MAYj8mRBxl8JhiofPUOzi93UhZhJXq2yIqhd1GpSqLnLd2HuJcKY2IdDDDVTwpAN63UM_hzpZ_tc1G0C5eUh1DAAvhadtNM.vT1HhQo8M_CVRxwAYsmwcSIf391d8ANuxIx9GihZ8fo&amp;dib_tag=se&amp;keywords=80kg%2Bservo&amp;plpRedirect=mhFallback&amp;qid=1797606141&amp;sr=8-6&amp;th=1">Link</a></td></tr>
+            <tr><td>5pc 18T Metal Servo Arm Horn Round Type</td><td>1</td><td></td><td>$16.99</td><td><a href="https://www.amazon.com/RCmall-Steering-Compatible-Futaba-Airplane/dp/B0GVB2DHJ6/ref=sr_1_2?crid=BV8VU85SEOA4&amp;dib=eyJ2IjoiMSJ9.Ckg1CHjop-NfNjduOGg0Lig-EH_dYrSufu_-3lw3J1c4SGWFaUygDDUrCXN4yh0WXsvLvfG2C6bqWuF62Ix5rsCQvfbxWBNZ5BmYq52fBnyARM0dh6y15ozY-u6GE2Kg1lwANOM8SiLJfHGBh92bOxUIQ3kb-40NMoi3zcp3qNLrBJY4buEf5HtHlK-FlfIoGlGbzXX6tPDr_rjEuZg2kYfAA5Ar0uoFCAvW7RuJC4xWL0x963hEeIloXGTND2KQGc2JMtAPIGwZTaDPSWDUd74IaFqCWWPAmapzXrvCpYg.IBIbHLyL-7reEewR5tdbrhcPc9kncaZVDWf48CxWfrI&amp;dib_tag=se&amp;keywords=18T%2BMetal%2BServo%2BArm%2BHorn%2BRound%2BType&amp;qid=1797606528&amp;sprefix=18t%2Bmetal%2Bservo%2Barm%2Bhorn%2Bround%2Btype%2Caps%2C149&amp;sr=8-2&amp;th=1">Link</a></td></tr>
+            <tr><td>Flanged Ball Bearing 1/4</td><td>12</td><td></td><td>$17.00</td><td><a href="https://www.amazon.com/uxcell-FR188-2RS-Flanged-Bearing-Bearings/dp/B0CP7MQVZV/ref=sr_1_15?channelId=500&amp;clpRedir=Y&amp;dib=eyJ2IjoiMSJ9.sNlUd5FowU-3RhPCZNtOrXtfSNPfwmtDDgchx5B8kZTEzRLPv7xCgMAVOG0aRDM3IoRgFZgA4zIrjKSYPM7Il0zk3B34Zfi-Oa_BdPLc7-gPh-mWKEwuANgd73etXW08nsqzmumPy0rGsuAUKYV9WK1sPs2GpKlZvszJYhQsbTZexzVC7usuvHo77IOndLVdrvClaq33AJMV6vm-GRhFzzZrDAclNWWlAojHaF6UycY.w4nhTBfjl4YYFXXol3eVH-UZaPw-y4Udsqx4RrFfBOs&amp;dib_tag=se&amp;keywords=1%2F4%2Bin%2Bbore%2Bbearing%2Bflanged&amp;plpRedirect=mhFallback&amp;qid=1797607058&amp;sr=8-15&amp;th=1">Link</a></td></tr>
         </tbody>
     </table>
-    <p><strong>Total Cost: $549.54</strong></p>
 
+    <p>The total of components that we purchased for our project was $318.84. The total of components that were found for free or were donated was $356.28. Our project total including both purchased and found was $675.12.</p>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#"><span>Homepage</span></a>
+        <a class="side next" href="#design-process"><span>Design Process</span></a>
+    </nav>
 </section>
 
 <hr>
 
-<section id="data-energy-flow">
-  <h2>Data and Energy Flow</h2>
+<section id="design-process">
+    <h2>Design Process</h2>
 
-  <h3>Data and Energy Flow Diagram</h3>
-  <img src="media/blue-ghost.png" alt="Data and Energy Flow Diagram">
+    <p>Our key design priorities for the project which motivated our design choices/process were:</p>
 
-  <h3>Explanation</h3>
-  <p>
-      The Blue Ghost scared away your energy flow diagram. You will have to put one in if you use this template.
-  </p>
+    <ul>
+        <li>To create a five-legged robot that moves</li>
+        <li>To create a to scale, realistic model of Rocky (to the movie/book)</li>
+        <li>To use materials sustainably</li>
+    </ul>
+
+    <p>These priorities were chosen and agreed upon as they aligned with all team members’ learning goals and values.</p>
+
+    <p>For our design process we emphasised creating smaller prototypes to test different aspects of the mechanical, electrical, and software side, as well as to make sure everything integrated smoothly.</p>
+
+    <p>While this choice meant more time spent on parts that wouldn’t directly be seen in the final product, it aligned with our design priorities of using materials sustainably and fitting our budget since we could test with much smaller and less costly prototypes. This also allowed different subteams to work in parallel, such as having the programmer test code on our prototype (Pebble 2) while mechanical worked on CADing and assembling the final Rocky.</p>
+
+    <p>Another key design decision we made was to build a Rocky with only four legs. In the movie and book Rocky is described as having five evenly spaced legs. We initially planned on building a five-legged Rocky with one of the legs elevated from the ground, but pivoted halfway through the design process. We chose to pivot at that point because of budgetary (3 additional servos would be out of budget) and time constraints (outside circumstances resulted in us having less done by that point than what we’d planned for). We made this tradeoff between having a more “realistic” Rocky and having one that worked as we felt that it was worth having a working four-legged Rocky than a nonworking/not finished five-legged Rocky.</p>
+
+    <p>Finally, we decided to have Rocky dance instead of walking. While we were able to make him walk for a short time, he burnt out one of his servos while doing so. We replaced it but didn’t want to cause another servo to be wasted, so we pivoted. While we did do rough calculations for the servos to ensure that they would survive his weight at his to-scale size, due to budget constraints, we weren’t able to have an adequate factor of safety for his knees, which caused the servo to fry. However, we were able to make Pebble 2 walk for a sustained period of time.</p>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#budget-breakdown"><span>Budget Breakdown</span></a>
+        <a class="side next" href="#system-diagrams"><span>System Diagrams</span></a>
+    </nav>
+</section>
+
+<hr>
+
+<section id="system-diagrams">
+    <h2>System Diagrams</h2>
+
+    <h3>Software</h3>
+    <a href="softwarearc.jpg"><img src="softwarearc.jpg" alt="Software diagram" loading="lazy"></a>
+
+    <h3>Electrical</h3>
+    <a href="media/electrical_diagram.jpg"><img src="media/electrical_diagram.jpg" alt="Electrical diagram" loading="lazy"></a>
+
+    <h3>Mechanical</h3>
+    <a href="mechanicaldiagram.png"><img src="mechanicaldiagram.png" alt="Mechanical diagram" loading="lazy"></a>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#design-process"><span>Design Process</span></a>
+        <a class="side next" href="#software"><span>Software</span></a>
+    </nav>
 </section>
 
 
 <hr>
 
 <section id="software">
-    <h2>Evolution of the Code</h2>
-    
-    <ol>
-        <li>
-            <strong>Initial Logic:</strong>
-            <ul>
-                <li>Ghost moves toward player.</li>
-                <li>Ghost runs from player powered up by a power pellet.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Second Iteration:</strong>
-            <ul>
-                <li>Ghost hides when it is not "it".</li>
-                <li>Ghost seeks when it is "it".</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Final Iteration:</strong>
-            <ul>
-                <li>Ghost opens arms and waits.</li>
-                <li>When player approaches ghost, they hug and become friends.</li>
-            </ul>
-        </li>
-    </ol>
+    <h2>Software</h2>
 
-    <h3>Final Code Design Elements</h3>
-    <img src="softwarearc.jpg" alt="Software Architecture Diagram">
-    <br />
-    <p><strong>Code Repository:</strong> <a href="https://github.com/">GitHub Link</a></p>
-    <br />
+    <p>Pebble, the first walking iteration, had an Arduino Nano that then changed to an ESP32, programmed on Arduino IDE. This was ported to ESP-IDF for the bigger version, with the build system being CMake. All the files being in one common place was much more beneficial than various separate Arduino IDE files, as seen in the MVP folder. It also gave the opportunity to operate the code at a lower level, for example altering servo position using ticks instead of <code>writeMicroseconds()</code>.</p>
+
+    <p>Rocky’s firmware runs on an ESP32 Devkit, written in C++ on the ESP-IDF. The ESP32 handles the gait planning, the balance, the IMU, servo movements and the wifi. The inverse kinematics was shaped and planned for a quadruped robot in the orientation of a pentagon; as such, the calculations were based on that shape. We have two operational spider robots, both with similar planned gaits. These gaits utilize inverse kinematics to plan out each step rather than just hard coding. Implemented in the code, these pre-planned steps are used as safety checks and ways to ensure balance, where to lean to make sure the robot is even.</p>
+
+    <div class="media-row">
+        <a href="media/ik1.jpg"><img src="media/ik1.jpg" alt="Handwritten inverse kinematics notes, page 1" loading="lazy"></a>
+        <a href="media/ik2.jpg"><img src="media/ik2.jpg" alt="Handwritten inverse kinematics notes, page 2" loading="lazy"></a>
+    </div>
+
+    <p>Using IK also lets us pre-plan certain things like how the servo will be placed on Rocky.</p>
+
+    <div class="media-row single">
+        <a href="media/servozero.jpg"><img src="media/servozero.jpg" alt="Zeroing a servo on one of Rocky's legs" loading="lazy"></a>
+    </div>
+
+    <p>The original gait is a simple creep gait, which was adjustable from 10mm to 100 mm per cycle consistently. The second gait for the bigger robot was planned to be around 70 mm per cycle (adjustable from 20mm to 100mm), with the length of time per step also being adjustable from 5000 ms a step ~ 1200 ms a step. The software is structured by a main file that starts the servos, connects the IMU, then loops over reading the serial and wifi for commands and sending commands to the servos. There's a “g” for standing, and a “w” for walking forward. The original iteration of the code had similar commands to these, except in Arduino IDE.</p>
+
+    <p>The gait was initially designed to prioritize a lower current draw along with providing relief to the shoulder servos; however, this proved slightly ineffective as it put more pressure on the knee servos, which are the weakest ones. For a future iteration, a gait that puts less pressure on these knee servos may be more beneficial, along with swapping the 25 kg and 40 kg servos. The evolution of the gait on the initial prototype can be seen from the difference between the first video and the second video.</p>
+
+    <div class="media-row">
+        <video controls muted preload="metadata" playsinline src="media/vid1.mp4" poster="media/vid1-poster.jpg" aria-label="First video of the prototype walking"></video>
+        <video controls muted preload="metadata" playsinline src="media/vid2.mp4" poster="media/vid2-poster.jpg" aria-label="Second video of the prototype walking"></video>
+    </div>
+
+    <p>As seen, the gait is slow and shifts a lot in place. This gait prioritized limiting the current draw (as at the time, the PCA struggled to handle the current being drawn by all the servos), and balance, as being able to lift up on one leg to move was at times also a challenge.</p>
+
+    <table class="commands">
+        <tbody>
+            <tr><td><kbd>g</kbd></td><td>stand</td></tr>
+            <tr><td><kbd>x</kbd></td><td>emergency stop</td></tr>
+            <tr><td><kbd>p</kbd></td><td>rest pose from limp</td></tr>
+            <tr><td><kbd>r</kbd></td><td>crouch and hold</td></tr>
+            <tr><td><kbd>z</kbd></td><td>calibration pose</td></tr>
+            <tr><td><kbd>w</kbd> / <kbd>b</kbd></td><td>walk forward/backwards</td></tr>
+            <tr><td><kbd>+</kbd> / <kbd>-</kbd></td><td>faster or slower</td></tr>
+            <tr><td><kbd>]</kbd> / <kbd>[</kbd></td><td>longer/shorter steps</td></tr>
+            <tr><td><kbd>s</kbd></td><td>stop</td></tr>
+            <tr><td><kbd>i</kbd></td><td>imu check</td></tr>
+            <tr><td><kbd>v</kbd></td><td>print joint angles</td></tr>
+        </tbody>
+    </table>
+
+    <h3>Poses</h3>
+    <table class="commands">
+        <tbody>
+            <tr><td><kbd>1</kbd></td><td>wiggle</td></tr>
+            <tr><td><kbd>4</kbd></td><td>circle</td></tr>
+            <tr><td><kbd>5</kbd></td><td>dance</td></tr>
+        </tbody>
+    </table>
+
+    <h3>Single joint moves</h3>
+    <p>“hip/knee/shoulder” “leg #” “degree”<br>Ex: <code>shoulder 4 90</code></p>
+
+    <p>The robot itself doesn’t move servos until a command is given; additionally, there is a tipping mechanism where if the IMU detects more than 15 degrees of tilt, the system stops. If the IMU also gets inconsistent/bad readings it skips them and gives up after doing 20 in a row. If the phone disconnects, Rocky finishes his current steps before stopping and going to stand.</p>
+
+    <p>The serial monitor itself runs on 115200 baud, and the digital servos on Rocky run at 300 Hz from a range of 500-2500 us pulses. There are 4 80 kg shoulder servos, 4 40 kg hip servos and 4 25 kg knee servos. Pebble had analog servos and ran on 50 Hz, all of them around ~11-13 kg. For Rocky, leg angles were updated around once every 20 ms.</p>
+
+    <p>The PCA’s Oscillator was ~27.25 MHz, measured with a logic analyzer. The ESP, IMU, and PCA communicated via I2C through different SDA/SCL ports on the ESP32 itself; the PCA and IMU are on separate I2C buses. Optional phone-control can be operated by a phone joining Rocky’s wifi network and opening the IP address (HTTP protocol), which stops checking the device after 3 seconds and makes Rocky stop.</p>
+
+    <div class="media-row single">
+        <a href="media/logicanalyzer-web.jpg"><img src="media/logicanalyzer-web.jpg" alt="Rocky wired up to the logic analyzer" loading="lazy"></a>
+    </div>
+
+    <p>The dependencies are:</p>
+    <ul>
+        <li>ESP-IDF v6.1.1 (includes FreeRTOS, esp_wifi, esp_http_server, esp_netif, esp_event, nvs_flash, the UART driver and esp_timer)</li>
+        <li>esp-idf-lib/pca9685 v1.0.9, the PCA9685 servo driver</li>
+        <li>esp-idf-lib/i2cdev v2.3.0, the I2C bus layer</li>
+        <li>esp-idf-lib/esp_idf_lib_helpers v1.4.2</li>
+    </ul>
+
+    <a class="button" href="https://github.com/havalynhale/tau-ceti-pie-2026/tree/main/tau-ceti">Source code on GitHub</a>
+
+    <div class="media-row wide">
+        <video controls muted preload="metadata" playsinline src="media/rocky-no-shell.mp4" poster="media/rocky-no-shell-poster.jpg" aria-label="Rocky walking without his body skin"></video>
+    </div>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#system-diagrams"><span>System Diagrams</span></a>
+        <a class="side next" href="#electrical"><span>Electrical</span></a>
+    </nav>
 </section>
 
 <section id="electrical">
-    <h3>Circuit Design</h3>
-    <p>The circuit has been eated by a ghost.</p>
+    <h2>Electrical</h2>
 
-    <h3>System Diagrams</h3>
-    <h4>Circuit Design</h4>
-    <p><strong>Description:</strong> The circuit tried to fry the ghost.</p>
-    <p><strong>Diagram:</strong></p>
-    <img src="electrical_diagram.png" alt="Circuit Diagram">
+    <h3>Wiring &amp; Components</h3>
+    <p>Rocky is powered by an 11.1V 3S 5200 mAh LiPo battery attached to 12 AWG tinned-copper silicone wire. To prevent the entire system from shorting &amp; to prevent a high current spike, there is a 30A inline fuse leading directly from the + terminal on the battery. Additionally, there’s a 30A 12V DC SPST latching toggle switch that’s in line with the fuse (also connected to the + terminal). The switch is to connect and disconnect the battery from the main power line and acts as our emergency stop, separating the battery and the fuse from our fuse block. The negative (-) terminal of our battery directly connects to the fuse block’s common ground bus.</p>
+
+    <p>The fuse block is like the heart of the system. There are 5 buck converters that are connected to each of the terminals, with each buck converter having its own 15A fuse, with the ESP/PCA buck converter having only a 3A fuse. Each of the 4 20A CC/CV buck converters handles its own voltage rail. Two of them both handle two 80 kg servos at ~8.0V. One handles all of the 40 kg servos at ~6.8V, and one handles all of the 25 kg servos at ~6.8V. The final buck converter handles the ESP and PCA at 5V, and is a simple DC buck converter.</p>
+
+    <h3>Power Distribution</h3>
+    <p>The fuse block gives power to the 5 buck converters that act as branches to isolate high-current servo loads from sensitive control electronics.</p>
+
+    <ul>
+        <li>8.0V Rails: Two dedicated 15A fused branches with 14 AWG wire, stepping down 11.1V to 8.0V. Each buck converter powers a diagonal pair of 80 kg servos, with a 6.5A peak stall current, 13.0A peak per rail.</li>
+        <li>6.8V Rails: Two 15A fused branches with 14 AWG wire feed into two more 20A CC/CV buck converters, that are stepped down to 6.8V. One branch powers all of the 40 kg servos (3.9A stall each/15.6A peak), and the other branch powers all of the 25 kg servos (2.9A stall each/11.6A peak).</li>
+        <li>5V Rail: This is the logic and control rail, with a 3A fuse that feeds into an LM2596 step-down buck converter regulated to 5V, that powers the ESP32, PCA9685 and the MPU6050.</li>
+    </ul>
+
+    <h3>Signal and Ground</h3>
+    <p>The ESP32 communicates with the PCA9685 and MPU6050 over separate I2C buses (SDA and SCL, 22AWG). The PCA9685 outputs PWM control signals at 300 Hz to all 12 servos, while its high current V+ terminal remains disconnected so no current from the servos is passed through. The MPU6050 outputs digital data signals, with each axis measured as a 16-bit signed integer. All buck converters, logic grounds, and servo grounds are tied together at the fuse block’s shared negative ground bus to ensure minimal PWM jitter.</p>
+
+    <h3>Operation Conditions</h3>
+    <p>Under a worst-case scenario where all servos stall, total load power reaches 395.5W (~444 W at the battery assuming ~90% buck converter efficiency, or ~40A at 11.1V). However, Rocky has a 4-legged crawl gait in which only 1 leg swings at a time, with the rest of the legs remaining relatively static, resulting in an average draw of around ~10A to ~14A. Paired with our selected LiPo battery, this power budget estimates that it can operate for ~18 to ~25 minutes under normal crawl gait conditions, remaining within the 30A fuse limit and 15A per rail fuse limits.</p>
+
+    <a href="media/electrical_diagram.jpg"><img src="media/electrical_diagram.jpg" alt="Electrical diagram" loading="lazy"></a>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#software"><span>Software</span></a>
+        <a class="side next" href="#mechanical"><span>Mechanical</span></a>
+    </nav>
 </section>
 
 <hr>
 
 <section id="mechanical">
-    <h2>Mechanical Aspects</h2>
-  
-    <article id="ghost-box">
-      <h3>Box</h3>
-      <p><strong>Design Concepts:</strong></p>
-      <img src="mechanicaldiagram.png" alt="box">
-    </article>
-      
-  </section>
+    <h2>Mechanical Design</h2>
+
+    <p>The mechanical design was heavily based on our priorities of sustainable material usage and creating a to-scale Rocky. This meant we used laser-cut wood over 3D printing where possible, designed modularly, and added enough supports to decrease unwanted movement.</p>
+
+    <p>The base of Rocky is made up of two laser-cut wooden panels that sandwich 3D printed spacers with bolts going through. It has holes for 2 detachable electronics panels, a cutout to hold the battery, and slots for each leg to connect to. The electronics panels were built to be detachable so that they could be changed while testing different electronic configurations/components without needing the entire base to be recut.</p>
+
+    <div class="media-row single">
+        <a href="media/cad-base.png"><img src="media/cad-base.png" alt="CAD of the base" loading="lazy"></a>
+    </div>
+
+    <p>The legs are designed to be modular in that they are secured to the base with 4 bolts and can come off to be modified or tested individually without a large impact on the project as a whole. Each leg is made up of a hip servo which rotates in the x plane and a shoulder and knee servo which rotate in the y plane. Our torque calculations that used the length and weight of each segment informed our decision to use 40 kg servos for the hips, 80 kg servos for the shoulders, and 25 kg servos for the knees.</p>
+
+    <div class="media-row single">
+        <a href="media/cad-leg.png"><img src="media/cad-leg.png" alt="CAD of a leg" loading="lazy"></a>
+    </div>
+
+    <p>The legs are also built with wood panels sandwiching 3D printed spacers and servo housing. All of the servos utilize a servo block design that ensures that the horns don’t tilt along the non rotating axes which could create unnecessary load on the servos. Additionally, each joint uses a fixed standoff  inside of a bearing on the opposite side of the leg part as the servo. This prevents the leg from being cantilevered, allows for smooth movement, and creates a tight joint.</p>
+
+    <div class="media-row single">
+        <a href="media/cad-leg-inside.png"><img src="media/cad-leg-inside.png" alt="CAD of a leg with the side panels hidden" loading="lazy"></a>
+    </div>
+
+    <p>For the leg spacers, we press fit square nuts into 3D printed spacers, which created a secure structure with the wood. We secured dog shoes to the bottom of all the legs to increase traction.</p>
+
+    <p>Finally, we wanted to make him look like Rocky. Thus, we made skin out of chipboard and painted it. We decided to go with chipboard as it is better for the environment than some of the other options. We first tried to scale a model we found online to fit Rocky; however, we quickly decided to make our own using chamfers and the sheet metal tool in Onshape. We found settings for the laser cutter that would create a score line. We laser-cut the legs and pivoted to hand cutting the body due to the sheer size of it.</p>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#electrical"><span>Electrical</span></a>
+        <a class="side next" href="#gallery"><span>Gallery</span></a>
+    </nav>
+</section>
   
 
 <hr>
 
-<section id="prototype">
-    <h2>Prototype</h2>
-    
-    <p>
-      It all came together.
-    </p>
-       
-    <h3>Key Features</h3>
-  
-    <h3>Prototype Gallery</h3>
-    <div class="image-container">
-      <img src="media/ghosts.png" alt="prototype">
+<section id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+        <video class="big" controls muted preload="metadata" playsinline src="media/rocky-skin.mp4" poster="media/rocky-skin-poster.jpg" aria-label="Rocky moving with his skin on"></video>
+        <a class="big" href="media/rocky-finished.jpg"><img src="media/rocky-finished.jpg" alt="Rocky finished with his skin on" loading="lazy"></a>
+        <a href="media/team-rocky.jpg"><img src="media/team-rocky.jpg" alt="Two teammates with Rocky standing in his paper hat" loading="lazy"></a>
+        <a href="media/rocky-tables.jpg"><img src="media/rocky-tables.jpg" alt="A teammate sitting behind Rocky on two tables" loading="lazy"></a>
+        <a href="media/rocky-pebble2.jpg"><img src="media/rocky-pebble2.jpg" alt="Rocky standing next to Pebble 2" loading="lazy"></a>
+        <a href="media/rocky-no-skin.jpg"><img src="media/rocky-no-skin.jpg" alt="Rocky standing with no skin on" loading="lazy"></a>
+        <a href="media/rocky-hat.jpg"><img src="media/rocky-hat.jpg" alt="Rocky lying across two tables with a paper hat on" loading="lazy"></a>
+        <a href="media/rocky-no-shell.jpg"><img src="media/rocky-no-shell.jpg" alt="Rocky with his leg skins on and his electronics showing" loading="lazy"></a>
+        <a href="media/rocky-inside.jpg"><img src="media/rocky-inside.jpg" alt="Electronics inside Rocky's body" loading="lazy"></a>
+        <a href="media/fixing-leg.jpg"><img src="media/fixing-leg.jpg" alt="Working on one of Rocky's legs" loading="lazy"></a>
+        <a href="media/fixing-electronics.jpg"><img src="media/fixing-electronics.jpg" alt="Two teammates working on Rocky's electronics" loading="lazy"></a>
+        <a href="media/checking-rocky.jpg"><img src="media/checking-rocky.jpg" alt="Working on Rocky with his top open" loading="lazy"></a>
+        <a href="media/rocky-shell.jpg"><img src="media/rocky-shell.jpg" alt="Rocky's painted body skin" loading="lazy"></a>
+        <a href="media/pebble1.jpg"><img src="media/pebble1.jpg" alt="Pebble 1 with three legs" loading="lazy"></a>
+        <a href="media/pebble1-pebble2.jpg"><img src="media/pebble1-pebble2.jpg" alt="Pebble 1 next to Pebble 2" loading="lazy"></a>
+        <a href="media/pebble2.jpg"><img src="media/pebble2.jpg" alt="Pebble 2 with four legs" loading="lazy"></a>
+        <a href="media/pebble2-build.jpg"><img src="media/pebble2-build.jpg" alt="Pebble 2 on a stand with its wiring showing" loading="lazy"></a>
+        <a href="media/pebble2-skin.jpg"><img src="media/pebble2-skin.jpg" alt="Pebble 2 with test skin on" loading="lazy"></a>
+        <a href="media/skin-tests.jpg"><img src="media/skin-tests.jpg" alt="Three test leg skins" loading="lazy"></a>
+        <a href="media/cad-rocky.png"><img class="cad" src="media/cad-rocky.png" alt="CAD of Rocky without skin" loading="lazy"></a>
+        <a href="media/cad-rocky-legs.png"><img class="cad" src="media/cad-rocky-legs.png" alt="CAD of Rocky with leg skins" loading="lazy"></a>
+        <a href="media/cad-rocky-skin.png"><img class="cad" src="media/cad-rocky-skin.png" alt="CAD of Rocky with full skin" loading="lazy"></a>
     </div>
-  
-  </section>
-  
+
+    <p class="credit">Moon maps: NASA/JPL-Caltech/SSI/LPI and USGS, some tinted. Sun photo: NASA. <a href="https://commons.wikimedia.org/wiki/File:Wide-field_view_of_the_sky_around_the_bright_star_Fomalhaut_(eso1216c).jpg">Star photo</a>: NASA, ESA, and the Digitized Sky Survey 2, acknowledgment: Davide De Martin (ESA/Hubble), <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, cropped and darkened.</p>
+
+    <nav class="sides" aria-label="Previous and next section">
+        <a class="side prev" href="#mechanical"><span>Mechanical</span></a>
+        <a class="side next" href="#"><span>Homepage</span></a>
+    </nav>
+</section>
 
 </body>
 </html>

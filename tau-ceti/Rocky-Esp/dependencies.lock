@@ -1,0 +1,42 @@
+dependencies:
+  esp-idf-lib/esp_idf_lib_helpers:
+    component_hash: 2b46288d7500846fe9f5ca7bfa2597067de9e38d94fb0d6ff834639ab02734ba
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.4.2
+  esp-idf-lib/i2cdev:
+    component_hash: a8233c99728eaff9fb99ec0e51fa5dbc8baaa2ca268e73a5239a07846e90066d
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.3.0
+  esp-idf-lib/pca9685:
+    component_hash: 3881c9f7c5830d9051d253fd48dff0e873be563499e211ca05832b8b6b864b4f
+    dependencies:
+    - name: esp-idf-lib/esp_idf_lib_helpers
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: esp-idf-lib/i2cdev
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.9
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+direct_dependencies:
+- esp-idf-lib/esp_idf_lib_helpers
+- esp-idf-lib/i2cdev
+- esp-idf-lib/pca9685
+- idf
+manifest_hash: 507da90146c262bcaff0f5f2710146d3c0b03fdd851cdcdb7dca3a2ddafe3d29
+target: esp32
+version: 3.0.0
